@@ -1,0 +1,30 @@
+.subdiv, .subsubdiv {
+    height: 50%;
+    background-color: aqua;
+    border: 10px solid pink;
+    margin: 10px;
+    overflow: hidden;
+}
+
+.subsubdiv {
+    display: flex;
+}
+
+.subcont {
+    background-color: blueviolet;
+    border: 10px solid grey;
+    width: 50%;
+    height: 100%;
+}
+
+.container {
+    border: 10px solid red;
+    width: 1500px;
+    height: 560px;
+    background-color: aquamarine;
+    display: flex;
+}
+
+img {
+    width: auto;
+}

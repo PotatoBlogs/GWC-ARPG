@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="style.css" rel="stylesheet">
+    <title>Game</title>
+</head>
+<body>
+    <h1>It's an A-RPG!</h1>
+<div class="container">
+    <div class="subcont">
+    <div class="subsubdiv">
+        <!--This is for the image of the room-->
+        <p>Jung</p>
+        <img src="ARPG_BACKGROUNDS/jung.webp" alt="">
+    </div>
+    <div class="subdiv">
+        <!--This is for the actions and fighting-->
+        <p>Actions</p>
+        <button onclick="search()">Search</button>
+    </div>
+    </div>
+<div class="subcont">
+    <div class="subsubdiv">
+        <!--This is for who you're fighting-->
+        <p>Monke | Health: </p>
+        <p id="enemyhp">100</p>
+        <img id="enemyimg" src="ARPG_CHARACTERS/monke.webp" alt="">
+    </div>
+
+    <div class="subdiv" id="inventory">
+        <!--This is for your inventory-->
+        <p>Battle Actions & Inventory & Stats</p>
+        <p>Health: </p>
+        <p>100</p>
+        <button onclick="stickAttack()">Stick Attack!</button>
+    </div>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
